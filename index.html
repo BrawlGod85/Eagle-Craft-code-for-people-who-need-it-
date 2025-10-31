@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Brawl God Craft!</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Three.js from CDN -->
+  <script src="https://unpkg.com/three@0.161.0/build/three.min.js"></script>
+</head>
+<body>
+  <div id="hud">
+    <div id="title">Brawl God Craft!</div>
+    <div id="info">Click to lock pointer • WASD to move • Space to jump • Left click remove • Right click place</div>
+  </div>
+
+  <div id="crosshair">+</div>
+
+  <div id="hotbar">
+    <div class="slot selected" data-index="0" style="background:#c06040">Bricks</div>
+    <div class="slot" data-index="1" style="background:#7fbf7f">Grass</div>
+    <div class="slot" data-index="2" style="background:#8fb0e0">Water</div>
+    <div class="slot" data-index="3" style="background:#d0c070">Sand</div>
+    <div class="slot" data-index="4" style="background:#b0b0b0">Stone</div>
+    <div class="slot" data-index="5" style="background:#e0a0e0">Crystal</div>
+    <div class="slot" data-index="6" style="background:#4040a0">Obsidian</div>
+    <div class="slot" data-index="7" style="background:#a07040">Wood</div>
+    <div class="slot" data-index="8" style="background:#f0f0f0">Snow</div>
+  </div>
+
+  <canvas id="c"></canvas>
+
+  <script src="main.js"></script>
+</body>
+</html>
